@@ -1,0 +1,26 @@
+model,areal_radius_GM_c2,cone_half_angle_deg
+Schwarzschild,2.01,10.5
+Schwarzschild,2.03,18.1
+Schwarzschild,2.05,23.3
+Schwarzschild,2.1,32.7
+Schwarzschild,2.2,45.4
+Schwarzschild,2.3,54.7
+Schwarzschild,2.4,62.1
+Schwarzschild,2.5,68.4
+Schwarzschild,2.6,73.8
+Schwarzschild,2.7,78.5
+Schwarzschild,2.8,82.7
+Schwarzschild,2.9,86.5
+Schwarzschild,3.0,90.0
+Schwarzschild,3.5,90.0
+Schwarzschild,4.0,90.0
+Index model,2.72,49.6
+Index model,2.75,57.2
+Index model,2.8,63.3
+Index model,2.9,71.4
+Index model,3.0,77.4
+Index model,3.1,82.2
+Index model,3.2,86.4
+Index model,3.297,90.0
+Index model,3.5,90.0
+Index model,4.0,90.0

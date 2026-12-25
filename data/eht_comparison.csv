@@ -1,0 +1,6 @@
+measurement,delta,err_minus,err_plus,sigma_one_sided,sigma_symmetric
+M87* (stellar-dynamics prior),-0.01,0.17,0.17,0.33098331527097175,0.33098331527097175
+Sgr A* VLTI prior,-0.08,0.09,0.09,1.4029684844007246,1.4029684844007246
+Sgr A* Keck prior,-0.04,0.1,0.09,0.9585240399562801,0.9080754062743706
+"Sgr A* VLTI, alternative analysis",-0.17,0.1,0.11,1.9660651236005928,2.059687272343478
+"Sgr A* Keck, alternative analysis",-0.13,0.11,0.11,1.602428759964229,1.602428759964229

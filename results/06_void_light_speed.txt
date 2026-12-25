@@ -1,0 +1,6 @@
+Hubble radius 4448 Mpc
+void R= 30 Mpc delta=-0.3: dU=-3.2e-06  faster by 6.3e-06 (1.9 km/s)  saves 621 yr over 9.78e+07 yr
+void R=100 Mpc delta=-0.3: dU=-3.5e-05  faster by 7.1e-05 (21.1 km/s)  saves 22997 yr over 3.26e+08 yr
+void R=300 Mpc delta=-0.2: dU=-2.1e-04  faster by 4.2e-04 (126.8 km/s)  saves 413953 yr over 9.78e+08 yr
+CMB: rms dT/T = 1.1e-5  ->  |Phi|/c^2 ~ 3.3e-05  (Sachs-Wolfe, dT/T = Phi/3c^2)
+cosmic potential at the centre of a uniform sphere of radius c/H0: 0.232

@@ -1,0 +1,7 @@
+G^t_t   = m**2*exp(-2*m/r)/r**4
+G^r_r   = -m**2*exp(-2*m/r)/r**4
+G^th_th = m**2*exp(-2*m/r)/r**4
+R       = -2*m**2*exp(-2*m/r)/r**4
+G^t_t - G^th_th = 0 ; G^t_t + G^r_r = 0
+box_g U = 0
+G^t_t - g^rr U'^2 = 0

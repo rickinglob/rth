@@ -1,0 +1,8 @@
+predicted delta = 0.0463
+M87* (stellar-dynamics prior)        delta=-0.01  distance = 0.33 sigma (one-sided), 0.33 sigma (symmetric mean)
+Sgr A* VLTI prior                    delta=-0.08  distance = 1.40 sigma (one-sided), 1.40 sigma (symmetric mean)
+Sgr A* Keck prior                    delta=-0.04  distance = 0.96 sigma (one-sided), 0.91 sigma (symmetric mean)
+Sgr A* VLTI, alternative analysis    delta=-0.17  distance = 1.97 sigma (one-sided), 2.06 sigma (symmetric mean)
+Sgr A* Keck, alternative analysis    delta=-0.13  distance = 1.60 sigma (one-sided), 1.60 sigma (symmetric mean)
+Sgr A* VLTI: diameter Schwarzschild 53.3 uas, index 55.7 uas
+Sgr A* Keck: diameter Schwarzschild 51.1 uas, index 53.5 uas

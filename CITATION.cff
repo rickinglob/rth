@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Code and data for: Time Is Relative to the Measured Speed of Light"
+authors:
+  - family-names: "[Surname]"
+    given-names: "[Given names]"
+    affiliation: "Department of Chemistry, The Institute of Science, Mumbai (Dr. Homi Bhabha State University)"
+date-released: "2026-12-01"
+version: "1.0.0"
+license: MIT
+repository-code: "[repository URL]"

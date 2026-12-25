@@ -1,0 +1,14 @@
+GM_sun/c^2 [m]                             1476.63
+deflection at limb [arcsec]                1.75119
+Shapiro round trip [microsec]              282.125
+g h / c^2 (22.5 m)                         2.45506e-15
+GPS speed term [microsec/day]              -7.10962
+GPS gravitational term [microsec/day]      45.6509
+GPS net [microsec/day]                     38.5413
+exponent 1/(1+gamma)                       0.499995
+exponent uncertainty                       5.75e-06
+
+Earth surface                      U=6.96e-10  1-v/c=1.39e-09 (0.000417 km/s)  1-clock=6.96e-10
+Sun surface                        U=2.12e-06  1-v/c=4.24e-06 (1.27 km/s)  1-clock=2.12e-06
+White dwarf (0.6 Msun, 8.8e6 m)    U=1.01e-04  1-v/c=2.01e-04 (60.4 km/s)  1-clock=1.01e-04
+Neutron star (1.4 Msun, 12 km)     U=1.72e-01  1-v/c=2.91e-01 (8.74e+04 km/s)  1-clock=1.58e-01
